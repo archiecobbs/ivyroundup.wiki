@@ -3,7 +3,7 @@
   * [Matt Benson](http://code.google.com/u/@UBBUQ1RQAhVBXwB7Fw%3D%3D/)
   * [hkaimio](http://code.google.com/u/hkaimio/)
   * [Nicolas Lalevée](http://code.google.com/u/@WRhTSlZVARVMVwV7/)
-  * [Neil Miller](https://code.google.com/u/107204461218920856688/)
+  * [Neil Miller](https://github.com/neilgmiller)
   * [Vladimir Ritz-Bossicard](http://code.google.com/u/vbossica/)
   * [rockwalrus](http://code.google.com/u/rockwalrus/)
   * Bryan Self
