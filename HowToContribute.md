@@ -12,7 +12,7 @@ Please create a [pull request](https://github.com/archiecobbs/ivyroundup/pulls) 
 
 **Please follow these guidelines when creating pull requests:**
   1. Include only the changes to `src/modules`, not `repo` (the contents of which are automatically generated)
-  1. Read and understand the [ModuleMaintainerGuidelines](ModuleMaintainerGuidelines.md).
+  1. Read and understand the [ModuleMaintainerGuidelines](https://github.com/archiecobbs/ivyroundup/wiki/ModuleMaintainerGuidelines).
   1. Make sure that running `ant repo` with your new files in place under `src/modules` doesn't generate any (new) warnings or errors.
   1. Make sure that running `ant -Dresolve.mod=foo` doesn't generate any errors (where "foo" is the name of your module; you can also use `resolve.org` and/or `resolve.rev`; these properties also accept specify multiple names separated by commas)
   1. Don't forget to set the "publication" attribute to the release date of the module.

@@ -16,7 +16,7 @@ A couple of notes about the above configuration:
   * Downloaded resources will be cached in `${user.home}/.ivy2/packager/cache`; if you don't want this, remove the `resourceCache` attribute.
   * The URLs above point to the master branch of Ivy RoundUp, which is always the most current.
 
-**IMPORTANT:** you also have to manually download certain software that requires a license agreement. See [ManuallyDownloadedSoftware](ManuallyDownloadedSoftware.md) for details.
+**IMPORTANT:** you also have to manually download certain software that requires a license agreement. See [ManuallyDownloadedSoftware](https://github.com/archiecobbs/ivyroundup/wiki/ManuallyDownloadedSoftware) for details.
 
 ## Fixed Revisions of Ivy RoundUp
 

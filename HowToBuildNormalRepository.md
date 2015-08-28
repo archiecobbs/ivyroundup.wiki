@@ -13,7 +13,7 @@ The Ivy RoundUp repository contains `ivy.xml` files but no actual artifacts. In 
 
 ## Software Requiring License Agreements
 
-See [ManuallyDownloadedSoftware](ManuallyDownloadedSoftware.md) for a list of software you must download manually, due to the requirement that you must click to accept a license.
+See [ManuallyDownloadedSoftware](https://github.com/archiecobbs/ivyroundup/wiki/ManuallyDownloadedSoftware) for a list of software you must download manually, due to the requirement that you must click to accept a license.
 
 ## Steps To Build Repository
 
